@@ -3,7 +3,7 @@ import requests
 
 def get_answer(context, question):
     API_URL = "https://api-inference.huggingface.co/models/deepset/roberta-base-squad2"
-    headers = {"Authorization": f"Bearer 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"}
+    headers = {"Authorization": f"Bearer "}
 
     payload = {
         "inputs": {
